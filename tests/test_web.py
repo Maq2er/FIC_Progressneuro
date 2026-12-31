@@ -73,6 +73,22 @@ class WorkspaceTests(unittest.TestCase):
             status, result = self.upload('sequence.txt', f'Строка {i}'.encode())
             self.assertEqual(status, 200)
             self.assertIn(f'Строка {i}', result['text'])
+    def test_real_scan_endpoint(self):
+        import base64
+        data=(SAMPLES/'ru-clean.png').read_bytes()
+        headers={'Origin':self.server.origin,'Content-Type':'application/octet-stream','X-FIC-Request':'1',
+                 'X-FIC-Filename':'scan.png','X-FIC-Engine':'tesseract','X-FIC-Scan-Mode':'auto'}
+        status,body=self.request('POST','/api/scan',data,headers)
+        self.assertEqual(status,200);result=json.loads(body)
+        self.assertEqual(result['document']['pages'][0]['ocr_engine'],'tesseract')
+        self.assertEqual(result['scan']['pdf_kind'],'raster_only')
+        self.assertTrue(base64.b64decode(result['scanPdf']).startswith(b'%PDF'))
+        self.assertTrue(base64.b64decode(result['searchablePdf']).startswith(b'%PDF'))
+        self.assertTrue(base64.b64decode(result['scanPreview']).startswith(b'\x89PNG'))
+        self.assertRegex(result['text'],r'[А-Яа-яЁё]{4,}')
+        headers['X-FIC-Scan-Mode']='manual';headers['X-FIC-Corners']='[[0,0],[1,0],[1,1]]'
+        status,_=self.request('POST','/api/scan',data,headers);self.assertEqual(status,400)
+        headers['Origin']='https://example.invalid';status,_=self.request('POST','/api/scan',data,headers);self.assertEqual(status,403)
     def test_worker_deadline(self):
         with patch('fic.web.JOB_TIMEOUT', 0.001):
             status, body = run_worker(SAMPLES/'ru-clean.png', self.server.options, 'tesseract', None)
