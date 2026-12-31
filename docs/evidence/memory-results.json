@@ -1,0 +1,122 @@
+[
+  {
+    "model": "Tesseract",
+    "file": "native.pdf",
+    "median_seconds": 0.10816688150003984,
+    "peak_tree_mib": 19.1796875,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "Tesseract",
+    "file": "scan.pdf",
+    "median_seconds": 1.0911435095000002,
+    "peak_tree_mib": 184.328125,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "Tesseract",
+    "file": "mixed.pdf",
+    "median_seconds": 0.9203077514999336,
+    "peak_tree_mib": 184.61328125,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "Tesseract",
+    "file": "ru-clean.png",
+    "median_seconds": 0.5937430719999952,
+    "peak_tree_mib": 89.32421875,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "Tesseract",
+    "file": "ru-skew12.png",
+    "median_seconds": 0.6047309034999557,
+    "peak_tree_mib": 92.7890625,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "Tesseract",
+    "file": "ru-table.png",
+    "median_seconds": 0.46955195250001225,
+    "peak_tree_mib": 89.41015625,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "RapidOCR",
+    "file": "native.pdf",
+    "median_seconds": 0.11757703350002657,
+    "peak_tree_mib": 21.21484375,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "RapidOCR",
+    "file": "scan.pdf",
+    "median_seconds": 2.565502897999977,
+    "peak_tree_mib": 738.5078125,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "RapidOCR",
+    "file": "mixed.pdf",
+    "median_seconds": 2.1186537725000107,
+    "peak_tree_mib": 736.03125,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "RapidOCR",
+    "file": "ru-clean.png",
+    "median_seconds": 1.6541866149999578,
+    "peak_tree_mib": 359.51171875,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "RapidOCR",
+    "file": "ru-skew12.png",
+    "median_seconds": 1.545859926500043,
+    "peak_tree_mib": 410.265625,
+    "codes": [
+      0,
+      0
+    ]
+  },
+  {
+    "model": "RapidOCR",
+    "file": "ru-table.png",
+    "median_seconds": 1.5406183480000664,
+    "peak_tree_mib": 320.9453125,
+    "codes": [
+      0,
+      0
+    ]
+  }
+]

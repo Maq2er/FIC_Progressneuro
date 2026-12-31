@@ -1,0 +1,272 @@
+[
+  {
+    "file": "ru-clean.png",
+    "exit": 0,
+    "seconds": 0.6105190149999657,
+    "cer": 0.46,
+    "wer": 3.03,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ТРЕБОВАНИЯ К ПАРТИИ\n\nСклад № 7. Отчёт за декабрь 2026 г.\nПолучено 128 единиц, остаток 43 единицы.\nМаркировка: АБ-204, температура +16 °С.\nСумма: 12 345,67 руб. Проверено 31.12.2026.\n\nПередача следующей смене после сверки.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "ru-noisy.jpg",
+    "exit": 0,
+    "seconds": 0.6820882330000018,
+    "cer": 2.74,
+    "wer": 6.06,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ТРЕБОВАНИЯ К ПАРТИИ\n\nСклад № 7. Отчёт за декабрь 2026 г.\nПолучено 128 единиц, остаток 43 единицы.\nМаркировка: AB-204, температура +16 shee\nСумма: 12 345,67 руб. Проверено 31.12.2026.\n\nПередача следующей смене после сверки.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "en-clean.png",
+    "exit": 0,
+    "seconds": 0.38981969600001776,
+    "cer": 0.0,
+    "wer": 0.0,
+    "sources": [
+      "ocr"
+    ],
+    "text": "QUALITY CONTROL\n\nBatch BR-17 / 2026-12-31\n\nReceived 128 units; 43 units remain.\nTemperature +16 °C; limit 21 °C.\nInvoice amount: 12,345.67 EUR.\n\nReview the document before approval.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "mixed.png",
+    "exit": 0,
+    "seconds": 0.6384312140000361,
+    "cer": 0.0,
+    "wer": 0.0,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ОТЧЁТ / QUALITY REPORT\nКомпонент: Sodium Chloride 0.9%\nПартия BR-17, серия АБ-204.\nГотовность 97,5%; срок 31.12.2026.\nControl sample: result PASS.\n\nСверить оригинал; не изменять цифры.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "mixed-rotated.png",
+    "exit": 0,
+    "seconds": 0.47389335999997684,
+    "cer": 1.09,
+    "wer": 4.0,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ОТЧЁТ / QUALITY REPORT\nКомпонент: Sodium Chloride 0.9%\nПартия ВВ-17, серия АБ-204.\nГотовность 97,5%; срок 31.12.2026.\nControl sample: result PASS.\n\nСверить оригинал; не изменять цифры.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "ru-faint.png",
+    "exit": 0,
+    "seconds": 0.6958809489999567,
+    "cer": 0.46,
+    "wer": 3.03,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ТРЕБОВАНИЯ К ПАРТИИ\n\nСклад № 7. Отчёт за декабрь 2026 г.\nПолучено 128 единиц, остаток 43 единицы.\nМаркировка: АБ-204, температура +16 °С.\nСумма: 12 345,67 руб. Проверено 31.12.2026.\n\nПередача следующей смене после сверки.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "native.pdf",
+    "exit": 0,
+    "seconds": 0.08063293399999338,
+    "cer": 0.0,
+    "wer": 0.0,
+    "sources": [
+      "pdf_native"
+    ],
+    "text": "ТРЕБОВАНИЯ К ПАРТИИ\nСклад № 7. Отчёт за декабрь 2026 г.\nПолучено 128 единиц, остаток 43 единицы.\nМаркировка: АБ-204, температура +16 °C.\nСумма: 12 345,67 руб. Проверено 31.12.2026.\nПередача следующей смене после сверки.",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "scan.pdf",
+    "exit": 0,
+    "seconds": 0.8287334519999945,
+    "cer": 2.73,
+    "wer": 12.0,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ОТЧЕТ / QUALITY REPORT\nКомпонент: Sodium Chloride 0.9%\n\nПартия ВВ-17, серия AB-204.\nГотовность 97,5%; срок 31.12.2026.\nControl sample: result PASS.\n\nСверить оригинал; не изменять цифры.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "mixed.pdf",
+    "exit": 0,
+    "seconds": 0.7669992030000117,
+    "cer": 1.24,
+    "wer": 5.17,
+    "sources": [
+      "pdf_native",
+      "ocr"
+    ],
+    "text": "ТРЕБОВАНИЯ К ПАРТИИ\nСклад № 7. Отчёт за декабрь 2026 г.\nПолучено 128 единиц, остаток 43 единицы.\nМаркировка: АБ-204, температура +16 °C.\nСумма: 12 345,67 руб. Проверено 31.12.2026.\nПередача следующей смене после сверки.\nОТЧЕТ / QUALITY REPORT\nКомпонент: Sodium Chloride 0.9%\n\nПартия ВВ-17, серия AB-204.\nГотовность 97,5%; срок 31.12.2026.\nControl sample: result PASS.\n\nСверить оригинал; не изменять цифры.\n",
+    "warnings": [
+      [],
+      []
+    ]
+  },
+  {
+    "file": "table.docx",
+    "exit": 0,
+    "seconds": 0.14357339200000752,
+    "cer": 0.0,
+    "wer": 0.0,
+    "sources": [
+      "docx"
+    ],
+    "text": "Сводка проверки\n\nПервая строка: 12 345,67 руб.\n\nПартия\tКоличество\nАБ-204\t128\n\nПосле таблицы: контроль завершён.",
+    "warnings": [
+      [
+        "No stable page numbers for DOCX; block order is document-body order. Headers, footers, drawings and embedded images are not extracted."
+      ]
+    ]
+  },
+  {
+    "file": "content.html",
+    "exit": 0,
+    "seconds": 0.06697248400001854,
+    "cer": 0.0,
+    "wer": 0.0,
+    "sources": [
+      "html"
+    ],
+    "text": "Проверка\n\nНомер АБ-204: 128.\n\nРезультат: OK.",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "legacy.txt",
+    "exit": 0,
+    "seconds": 0.08397423500002787,
+    "cer": 0.0,
+    "wer": 0.0,
+    "sources": [
+      "txt"
+    ],
+    "text": "Отчёт\r\nСумма 12 345,67 руб.",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "ru-skew12.png",
+    "exit": 0,
+    "seconds": 0.650142422999977,
+    "cer": 100.0,
+    "wer": 100.0,
+    "sources": [
+      "ocr"
+    ],
+    "text": "",
+    "warnings": [
+      [
+        "OCR found no recognized text."
+      ]
+    ]
+  },
+  {
+    "file": "ru-perspective.jpg",
+    "exit": 0,
+    "seconds": 0.4909598220000362,
+    "cer": 13.24,
+    "wer": 21.21,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ТРЕБОВАНИЯ К ПАРТИИ\nад № 7. Отчёт за декабрь 2026 г.\n3 единицы.\n\nСкл\nПолучено 128 единиц, остаток 4\n\nМаркировка: АБ-204, температура +16 °С.\n\nСумма: 12 345,67 руб. Проверено 31.12.2026.\n\nПередача следующей смене после сверки.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "mixed-lowres.jpg",
+    "exit": 0,
+    "seconds": 0.4126759659999948,
+    "cer": 2.19,
+    "wer": 8.0,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ОТЧЁТ / QUALITY REPORT\nКомпонент: Sodium Chloride 0.9%\nПартия ВВ-17, серия AB-204.\nГотовность 97,5%; срок 31.12.2026.\nControl sample: result PASS.\n\nСверить оригинал; не изменять цифры.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "ru-upside-down.png",
+    "exit": 0,
+    "seconds": 0.4345294690000401,
+    "cer": 0.46,
+    "wer": 3.03,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ТРЕБОВАНИЯ К ПАРТИИ\n\nСклад № 7. Отчёт за декабрь 2026 г.\nПолучено 128 единиц, остаток 43 единицы.\nМаркировка: АБ-204, температура +16 °С.\nСумма: 12 345,67 руб. Проверено 31.12.2026.\n\nПередача следующей смене после сверки.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "ru-columns.png",
+    "exit": 0,
+    "seconds": 0.4446225340000183,
+    "cer": 1.67,
+    "wer": 8.33,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ПЛАН ПОСТАВОК\n\nСклад: зона Б.\nТовар: бумага A4.\nПоступление: 48 уп.\nОстаток: 12 уп.\nЗаказ: 36 уп.\n\nСверка: 05.01.2027.\n\nКОНТРОЛЬ ПАРТИИ\n\nПартия BR-12.\nКачество: ОК.\nУпаковка: целая.\nТемпература: 18 °С.\nНомер ячейки: 15.\n\nСледующий осмотр: 06.01.\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "ru-table.png",
+    "exit": 0,
+    "seconds": 0.5170233499999881,
+    "cer": 10.94,
+    "wer": 19.05,
+    "sources": [
+      "ocr"
+    ],
+    "text": "ВЕДОМОСТЬ ОСТАТКОВ\n\nКод Название Количество Цена, руб.\nАВ-204 Мыло 128 12,50\nBR-17 Bymara 43 112,00\n[K-06 Boga 15 45,70\nИтого 186\n\n",
+    "warnings": [
+      []
+    ]
+  },
+  {
+    "file": "bad.pdf",
+    "exit": 2,
+    "stderr": "fic: Could not open PDF (invalid or encrypted PDF).\n",
+    "stdout": ""
+  },
+  {
+    "file": "empty.txt",
+    "exit": 0,
+    "stderr": "",
+    "stdout": "{\n  \"schema_version\": \"2.0\",\n  \"filename\": \"empty.txt\",\n  \"format\": \"txt\",\n  \"pages\": [\n    {\n      \"number\": null,\n      \"source\": \"txt\",\n      \"text\": \"   \\n\",\n      \"blocks\": [],\n      \"ocr_supplement\": null,\n      \"warnings\": [],\n      \"image_size\": null\n    }\n  ],\n  \"warnings\": [\n    \"No readable text recognized.\"\n  ]\n}\n"
+  }
+]
