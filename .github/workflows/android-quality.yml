@@ -22,7 +22,36 @@ jobs:
         run: |
           if [ -d android/app ]; then cd android; fi
           echo "FIC_ROOT=$PWD" >> "$GITHUB_ENV"
-          sdkmanager "platforms;android-35" "build-tools;35.0.0" "platform-tools" "emulator" "system-images;android-${{ matrix.api }};default;x86_64"
+          export ANDROID_HOME="$RUNNER_TEMP/fic-sdk"
+          export ANDROID_SDK_ROOT="$ANDROID_HOME"
+          mkdir -p "$ANDROID_HOME/platforms" "$ANDROID_HOME/build-tools" "$ANDROID_HOME/system-images/android-${{ matrix.api }}/default" "$RUNNER_TEMP/fic-sdk-download"
+          download() {
+            local url="$1" sha="$2" file="$RUNNER_TEMP/fic-sdk-download/${1##*/}"
+            curl -fL --retry 3 "$url" -o "$file"
+            echo "$sha  $file" | sha1sum -c
+          }
+          download https://dl.google.com/android/repository/platform-35_r02.zip 0bb560a90a7a2cbd0dd8348224d518b638fe7949
+          download https://dl.google.com/android/repository/build-tools_r35_linux.zip 2cfaa0bbb2336e9ec18ed3ecea84fa2e2af607bc
+          download https://dl.google.com/android/repository/platform-tools_r37.0.4-linux.zip ea47cb02c83c6194957d618fe62c3d68bccd7f38
+          download https://dl.google.com/android/repository/emulator-linux_x64-17302827.zip 353722f5ea175d007df3dab42df06b362f51bead
+          if [ "${{ matrix.api }}" = 26 ]; then
+            image=x86_64-26_r01.zip
+            image_sha=432f149c048bffce7f9de526ec65b336daf7a0a3
+          else
+            image=x86_64-35_r02.zip
+            image_sha=2d857d170c0d1b827149565da34b3383e5306f7f
+          fi
+          download "https://dl.google.com/android/repository/sys-img/android/$image" "$image_sha"
+          unzip -q "$RUNNER_TEMP/fic-sdk-download/platform-35_r02.zip" -d "$ANDROID_HOME/platforms"
+          unzip -q "$RUNNER_TEMP/fic-sdk-download/build-tools_r35_linux.zip" -d "$ANDROID_HOME/build-tools"
+          mv "$ANDROID_HOME/build-tools/android-15" "$ANDROID_HOME/build-tools/35.0.0"
+          unzip -q "$RUNNER_TEMP/fic-sdk-download/platform-tools_r37.0.4-linux.zip" -d "$ANDROID_HOME"
+          unzip -q "$RUNNER_TEMP/fic-sdk-download/emulator-linux_x64-17302827.zip" -d "$ANDROID_HOME"
+          unzip -q "$RUNNER_TEMP/fic-sdk-download/$image" -d "$ANDROID_HOME/system-images/android-${{ matrix.api }}/default"
+          echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          echo "$ANDROID_HOME/emulator" >> "$GITHUB_PATH"
           ./prepare-models.sh
           mkdir -p "$RUNNER_TEMP/fic-tools"
           curl -fL --retry 3 https://repo.maven.apache.org/maven2/org/eclipse/jdt/ecj/3.40.0/ecj-3.40.0.jar -o "$RUNNER_TEMP/fic-tools/ecj.jar"
@@ -56,11 +85,36 @@ jobs:
           cd "$FIC_ROOT"
           test -e /dev/kvm
           sudo chmod 666 /dev/kvm
-          echo no | avdmanager create avd --force --name fic-test --package "system-images;android-${{ matrix.api }};default;x86_64" --device pixel
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/fic-avd"
+          mkdir -p "$ANDROID_AVD_HOME/fic-test.avd"
+          cat > "$ANDROID_AVD_HOME/fic-test.ini" <<AVD
+          avd.ini.encoding=UTF-8
+          path=$ANDROID_AVD_HOME/fic-test.avd
+          target=android-${{ matrix.api }}
+          AVD
+          cat > "$ANDROID_AVD_HOME/fic-test.avd/config.ini" <<AVD
+          AvdId=fic-test
+          abi.type=x86_64
+          hw.cpu.arch=x86_64
+          hw.cpu.ncore=2
+          hw.ramSize=2048
+          hw.lcd.width=1080
+          hw.lcd.height=2200
+          hw.lcd.density=440
+          hw.gpu.enabled=yes
+          hw.gpu.mode=swiftshader_indirect
+          hw.camera.back=none
+          hw.camera.front=none
+          disk.dataPartition.size=2G
+          image.sysdir.1=system-images/android-${{ matrix.api }}/default/x86_64/
+          tag.id=default
+          tag.display=Default
+          PlayStore.enabled=false
+          AVD
           "$ANDROID_HOME/emulator/emulator" -avd fic-test -no-window -no-audio -no-snapshot -no-boot-anim -no-metrics -gpu swiftshader_indirect -port 5556 > build/emulator.log 2>&1 &
           emu=$!
           trap 'kill "$emu" || true' EXIT
-          adb -s emulator-5556 wait-for-device
+          timeout 180 adb -s emulator-5556 wait-for-device
           for i in {1..120}; do
             if [ "$(adb -s emulator-5556 shell getprop sys.boot_completed | tr -d '\r')" = 1 ]; then break; fi
             sleep 3
