@@ -1,0 +1,2301 @@
+[
+  {
+    "type": "clean",
+    "image": "1300-clean.png",
+    "metadata": {
+      "original_size": [
+        1320,
+        1000
+      ],
+      "oriented_size": [
+        1320,
+        1000
+      ],
+      "corrected_size": [
+        1320,
+        1000
+      ],
+      "method": "original",
+      "angle_degrees": 0.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "already_level",
+        "glyphs": 163,
+        "projection_gain": 1.0,
+        "peak_dominance": 2.377,
+        "median_glyph_height_px": 13.2
+      }
+    },
+    "raw": {
+      "char_errors": 0,
+      "chars": 243,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 243,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 243,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "clean",
+    "image": "1301-clean.png",
+    "metadata": {
+      "original_size": [
+        1320,
+        1000
+      ],
+      "oriented_size": [
+        1320,
+        1000
+      ],
+      "corrected_size": [
+        1320,
+        1000
+      ],
+      "method": "original",
+      "angle_degrees": 0.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "already_level",
+        "glyphs": 217,
+        "projection_gain": 1.0,
+        "peak_dominance": 2.416,
+        "median_glyph_height_px": 16.8
+      }
+    },
+    "raw": {
+      "char_errors": 7,
+      "chars": 275,
+      "word_errors": 4,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 7,
+      "chars": 275,
+      "word_errors": 4,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 7,
+      "chars": 275,
+      "word_errors": 4,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "clean",
+    "image": "1302-clean.png",
+    "metadata": {
+      "original_size": [
+        1320,
+        1000
+      ],
+      "oriented_size": [
+        1320,
+        1000
+      ],
+      "corrected_size": [
+        1320,
+        1000
+      ],
+      "method": "original",
+      "angle_degrees": 0.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "already_level",
+        "glyphs": 208,
+        "projection_gain": 1.0,
+        "peak_dominance": 2.426,
+        "median_glyph_height_px": 18.0
+      }
+    },
+    "raw": {
+      "char_errors": 0,
+      "chars": 251,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 251,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 251,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "clean",
+    "image": "1303-clean.png",
+    "metadata": {
+      "original_size": [
+        1320,
+        1000
+      ],
+      "oriented_size": [
+        1320,
+        1000
+      ],
+      "corrected_size": [
+        1320,
+        1000
+      ],
+      "method": "original",
+      "angle_degrees": 0.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "already_level",
+        "glyphs": 173,
+        "projection_gain": 1.0,
+        "peak_dominance": 2.169,
+        "median_glyph_height_px": 14.4
+      }
+    },
+    "raw": {
+      "char_errors": 0,
+      "chars": 255,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 255,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 255,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1304-combined.jpg",
+    "metadata": {
+      "original_size": [
+        683,
+        536
+      ],
+      "oriented_size": [
+        683,
+        536
+      ],
+      "corrected_size": [
+        1445,
+        1176
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 4.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 56,
+        "projection_gain": 1.899,
+        "peak_dominance": 1.435,
+        "median_glyph_height_px": 11.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 247,
+      "chars": 247,
+      "word_errors": 33,
+      "words": 33,
+      "exact_fields": {
+        "document_id": false,
+        "date": false,
+        "quantity": false,
+        "sum": false
+      },
+      "empty": true
+    },
+    "legacy": {
+      "char_errors": 71,
+      "chars": 247,
+      "word_errors": 14,
+      "words": 33,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": false,
+        "sum": false
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 16,
+      "chars": 247,
+      "word_errors": 4,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1305-combined.jpg",
+    "metadata": {
+      "original_size": [
+        844,
+        670
+      ],
+      "oriented_size": [
+        844,
+        670
+      ],
+      "corrected_size": [
+        1808,
+        1496
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 5.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 206,
+        "projection_gain": 3.421,
+        "peak_dominance": 1.92,
+        "median_glyph_height_px": 12.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 16,
+      "chars": 275,
+      "word_errors": 10,
+      "words": 41,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 37,
+      "chars": 275,
+      "word_errors": 8,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 6,
+      "chars": 275,
+      "word_errors": 3,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1306-combined.jpg",
+    "metadata": {
+      "original_size": [
+        865,
+        684
+      ],
+      "oriented_size": [
+        865,
+        684
+      ],
+      "corrected_size": [
+        1843,
+        1514
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 5.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 197,
+        "projection_gain": 3.53,
+        "peak_dominance": 2.127,
+        "median_glyph_height_px": 12.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 9,
+      "chars": 247,
+      "word_errors": 3,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 25,
+      "chars": 247,
+      "word_errors": 3,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 247,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1307-combined.jpg",
+    "metadata": {
+      "original_size": [
+        756,
+        602
+      ],
+      "oriented_size": [
+        756,
+        602
+      ],
+      "corrected_size": [
+        1612,
+        1332
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -5.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 71,
+        "projection_gain": 2.129,
+        "peak_dominance": 1.436,
+        "median_glyph_height_px": 12.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 164,
+      "chars": 256,
+      "word_errors": 26,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 6,
+      "chars": 256,
+      "word_errors": 5,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 2,
+      "chars": 256,
+      "word_errors": 1,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1308-combined.jpg",
+    "metadata": {
+      "original_size": [
+        710,
+        555
+      ],
+      "oriented_size": [
+        710,
+        555
+      ],
+      "corrected_size": [
+        1484,
+        1195
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -3.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 174,
+        "projection_gain": 2.744,
+        "peak_dominance": 2.102,
+        "median_glyph_height_px": 10.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 6,
+      "chars": 251,
+      "word_errors": 6,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 1,
+      "chars": 251,
+      "word_errors": 1,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 6,
+      "chars": 251,
+      "word_errors": 5,
+      "words": 34,
+      "exact_fields": {
+        "document_id": false,
+        "date": false,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1309-combined.jpg",
+    "metadata": {
+      "original_size": [
+        697,
+        542
+      ],
+      "oriented_size": [
+        697,
+        542
+      ],
+      "corrected_size": [
+        1449,
+        1156
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -3.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 194,
+        "projection_gain": 2.739,
+        "peak_dominance": 2.221,
+        "median_glyph_height_px": 10.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 4,
+      "chars": 250,
+      "word_errors": 4,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 68,
+      "chars": 250,
+      "word_errors": 9,
+      "words": 33,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 2,
+      "chars": 250,
+      "word_errors": 2,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1310-combined.jpg",
+    "metadata": {
+      "original_size": [
+        788,
+        621
+      ],
+      "oriented_size": [
+        788,
+        621
+      ],
+      "corrected_size": [
+        1678,
+        1375
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -5.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 88,
+        "projection_gain": 1.916,
+        "peak_dominance": 1.245,
+        "median_glyph_height_px": 12.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 8,
+      "chars": 268,
+      "word_errors": 7,
+      "words": 40,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 3,
+      "chars": 268,
+      "word_errors": 2,
+      "words": 40,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 10,
+      "chars": 268,
+      "word_errors": 4,
+      "words": 40,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1311-combined.jpg",
+    "metadata": {
+      "original_size": [
+        805,
+        628
+      ],
+      "oriented_size": [
+        805,
+        628
+      ],
+      "corrected_size": [
+        1683,
+        1352
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -3.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 192,
+        "projection_gain": 2.757,
+        "peak_dominance": 2.121,
+        "median_glyph_height_px": 11.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 11,
+      "chars": 257,
+      "word_errors": 10,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 39,
+      "chars": 257,
+      "word_errors": 6,
+      "words": 34,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 2,
+      "chars": 257,
+      "word_errors": 2,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": false,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1312-combined.jpg",
+    "metadata": {
+      "original_size": [
+        867,
+        687
+      ],
+      "oriented_size": [
+        867,
+        687
+      ],
+      "corrected_size": [
+        1847,
+        1519
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 5.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 193,
+        "projection_gain": 3.14,
+        "peak_dominance": 1.849,
+        "median_glyph_height_px": 13.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 5,
+      "chars": 258,
+      "word_errors": 4,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 258,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 258,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1313-combined.jpg",
+    "metadata": {
+      "original_size": [
+        872,
+        682
+      ],
+      "oriented_size": [
+        872,
+        682
+      ],
+      "corrected_size": [
+        1824,
+        1468
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 3.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 98,
+        "projection_gain": 2.122,
+        "peak_dominance": 1.648,
+        "median_glyph_height_px": 13.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 5,
+      "chars": 246,
+      "word_errors": 4,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 1,
+      "chars": 246,
+      "word_errors": 1,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 246,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1314-combined.jpg",
+    "metadata": {
+      "original_size": [
+        790,
+        616
+      ],
+      "oriented_size": [
+        790,
+        616
+      ],
+      "corrected_size": [
+        1642,
+        1312
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -3.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 189,
+        "projection_gain": 2.716,
+        "peak_dominance": 2.216,
+        "median_glyph_height_px": 11.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 40,
+      "chars": 257,
+      "word_errors": 12,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 44,
+      "chars": 257,
+      "word_errors": 9,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 6,
+      "chars": 257,
+      "word_errors": 5,
+      "words": 34,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1315-combined.jpg",
+    "metadata": {
+      "original_size": [
+        752,
+        597
+      ],
+      "oriented_size": [
+        752,
+        597
+      ],
+      "corrected_size": [
+        1602,
+        1321
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 5.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 198,
+        "projection_gain": 3.194,
+        "peak_dominance": 1.876,
+        "median_glyph_height_px": 11.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 87,
+      "chars": 269,
+      "word_errors": 15,
+      "words": 40,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 269,
+      "word_errors": 0,
+      "words": 40,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 269,
+      "word_errors": 0,
+      "words": 40,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1316-combined.jpg",
+    "metadata": {
+      "original_size": [
+        864,
+        675
+      ],
+      "oriented_size": [
+        864,
+        675
+      ],
+      "corrected_size": [
+        1808,
+        1453
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -3.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 104,
+        "projection_gain": 2.046,
+        "peak_dominance": 1.652,
+        "median_glyph_height_px": 13.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 4,
+      "chars": 243,
+      "word_errors": 4,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 243,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 1,
+      "chars": 243,
+      "word_errors": 1,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1317-combined.jpg",
+    "metadata": {
+      "original_size": [
+        784,
+        621
+      ],
+      "oriented_size": [
+        784,
+        621
+      ],
+      "corrected_size": [
+        1670,
+        1373
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -5.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 193,
+        "projection_gain": 3.359,
+        "peak_dominance": 2.195,
+        "median_glyph_height_px": 11.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 9,
+      "chars": 257,
+      "word_errors": 5,
+      "words": 37,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 2,
+      "chars": 257,
+      "word_errors": 1,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 2,
+      "chars": 257,
+      "word_errors": 1,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1318-combined.jpg",
+    "metadata": {
+      "original_size": [
+        841,
+        662
+      ],
+      "oriented_size": [
+        841,
+        662
+      ],
+      "corrected_size": [
+        1781,
+        1452
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 4.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 200,
+        "projection_gain": 3.398,
+        "peak_dominance": 2.134,
+        "median_glyph_height_px": 12.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 1,
+      "chars": 250,
+      "word_errors": 1,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 33,
+      "chars": 250,
+      "word_errors": 4,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 250,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "combined",
+    "image": "1319-combined.jpg",
+    "metadata": {
+      "original_size": [
+        767,
+        601
+      ],
+      "oriented_size": [
+        767,
+        601
+      ],
+      "corrected_size": [
+        1613,
+        1305
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 4.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 73,
+        "projection_gain": 1.859,
+        "peak_dominance": 1.409,
+        "median_glyph_height_px": 12.0,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 6,
+      "chars": 249,
+      "word_errors": 6,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 2,
+      "chars": 249,
+      "word_errors": 2,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 249,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "skew",
+    "image": "1320-skew.png",
+    "metadata": {
+      "original_size": [
+        1414,
+        1128
+      ],
+      "oriented_size": [
+        1414,
+        1128
+      ],
+      "corrected_size": [
+        3048,
+        2540
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -6.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 161,
+        "projection_gain": 3.894,
+        "peak_dominance": 1.996,
+        "median_glyph_height_px": 15.43,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 3,
+      "chars": 243,
+      "word_errors": 3,
+      "words": 33,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 243,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 243,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "skew",
+    "image": "1321-skew.png",
+    "metadata": {
+      "original_size": [
+        1392,
+        1098
+      ],
+      "oriented_size": [
+        1392,
+        1098
+      ],
+      "corrected_size": [
+        1474,
+        1204
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -4.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 218,
+        "projection_gain": 3.512,
+        "peak_dominance": 2.167,
+        "median_glyph_height_px": 17.72,
+        "deskew_scale": 1.0
+      }
+    },
+    "raw": {
+      "char_errors": 27,
+      "chars": 276,
+      "word_errors": 14,
+      "words": 41,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 6,
+      "chars": 276,
+      "word_errors": 3,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 6,
+      "chars": 276,
+      "word_errors": 3,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "skew",
+    "image": "1322-skew.png",
+    "metadata": {
+      "original_size": [
+        1394,
+        1100
+      ],
+      "oriented_size": [
+        1394,
+        1100
+      ],
+      "corrected_size": [
+        1476,
+        1206
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -4.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 204,
+        "projection_gain": 3.463,
+        "peak_dominance": 2.241,
+        "median_glyph_height_px": 19.01,
+        "deskew_scale": 1.0
+      }
+    },
+    "raw": {
+      "char_errors": 8,
+      "chars": 247,
+      "word_errors": 2,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 247,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 247,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "skew",
+    "image": "1323-skew.png",
+    "metadata": {
+      "original_size": [
+        1416,
+        1130
+      ],
+      "oriented_size": [
+        1416,
+        1130
+      ],
+      "corrected_size": [
+        3052,
+        2544
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 6.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 177,
+        "projection_gain": 3.914,
+        "peak_dominance": 1.986,
+        "median_glyph_height_px": 15.45,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 154,
+      "chars": 252,
+      "word_errors": 24,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 252,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 252,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "skew",
+    "image": "1324-skew.png",
+    "metadata": {
+      "original_size": [
+        1378,
+        1078
+      ],
+      "oriented_size": [
+        1378,
+        1078
+      ],
+      "corrected_size": [
+        1442,
+        1162
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -3.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 205,
+        "projection_gain": 3.188,
+        "peak_dominance": 2.421,
+        "median_glyph_height_px": 17.54,
+        "deskew_scale": 1.0
+      }
+    },
+    "raw": {
+      "char_errors": 7,
+      "chars": 251,
+      "word_errors": 8,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 1,
+      "chars": 251,
+      "word_errors": 2,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 1,
+      "chars": 251,
+      "word_errors": 2,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "skew",
+    "image": "1325-skew.png",
+    "metadata": {
+      "original_size": [
+        1408,
+        1120
+      ],
+      "oriented_size": [
+        1408,
+        1120
+      ],
+      "corrected_size": [
+        1510,
+        1250
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -5.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 208,
+        "projection_gain": 3.541,
+        "peak_dominance": 2.231,
+        "median_glyph_height_px": 19.2,
+        "deskew_scale": 1.0
+      }
+    },
+    "raw": {
+      "char_errors": 1,
+      "chars": 251,
+      "word_errors": 1,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 251,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 251,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "skew",
+    "image": "1326-skew.png",
+    "metadata": {
+      "original_size": [
+        1368,
+        1066
+      ],
+      "oriented_size": [
+        1368,
+        1066
+      ],
+      "corrected_size": [
+        2844,
+        2272
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -3.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 179,
+        "projection_gain": 2.117,
+        "peak_dominance": 1.82,
+        "median_glyph_height_px": 14.92,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 0,
+      "chars": 263,
+      "word_errors": 0,
+      "words": 40,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 3,
+      "chars": 263,
+      "word_errors": 1,
+      "words": 40,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 5,
+      "chars": 263,
+      "word_errors": 2,
+      "words": 40,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "skew",
+    "image": "1327-skew.png",
+    "metadata": {
+      "original_size": [
+        1418,
+        1132
+      ],
+      "oriented_size": [
+        1418,
+        1132
+      ],
+      "corrected_size": [
+        1530,
+        1274
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -6.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 208,
+        "projection_gain": 3.79,
+        "peak_dominance": 2.38,
+        "median_glyph_height_px": 18.05,
+        "deskew_scale": 1.0
+      }
+    },
+    "raw": {
+      "char_errors": 11,
+      "chars": 254,
+      "word_errors": 9,
+      "words": 34,
+      "exact_fields": {
+        "document_id": false,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 1,
+      "chars": 254,
+      "word_errors": 1,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 1,
+      "chars": 254,
+      "word_errors": 1,
+      "words": 34,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "perspective",
+    "image": "1328-perspective.png",
+    "metadata": {
+      "original_size": [
+        1320,
+        1000
+      ],
+      "oriented_size": [
+        1320,
+        1000
+      ],
+      "corrected_size": [
+        2692,
+        2068
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": 1.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 164,
+        "projection_gain": 1.316,
+        "peak_dominance": 1.534,
+        "median_glyph_height_px": 14.4,
+        "deskew_scale": 2.0
+      }
+    },
+    "raw": {
+      "char_errors": 0,
+      "chars": 246,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 246,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 246,
+      "word_errors": 0,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "perspective",
+    "image": "1329-perspective.png",
+    "metadata": {
+      "original_size": [
+        1320,
+        1000
+      ],
+      "oriented_size": [
+        1320,
+        1000
+      ],
+      "corrected_size": [
+        1364,
+        1058
+      ],
+      "method": "auto-deskew",
+      "angle_degrees": -2.5,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "accepted",
+        "glyphs": 219,
+        "projection_gain": 1.712,
+        "peak_dominance": 1.712,
+        "median_glyph_height_px": 16.8,
+        "deskew_scale": 1.0
+      }
+    },
+    "raw": {
+      "char_errors": 13,
+      "chars": 278,
+      "word_errors": 10,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": false
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 7,
+      "chars": 278,
+      "word_errors": 3,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 7,
+      "chars": 278,
+      "word_errors": 3,
+      "words": 41,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "perspective",
+    "image": "1330-perspective.png",
+    "metadata": {
+      "original_size": [
+        1320,
+        1000
+      ],
+      "oriented_size": [
+        1320,
+        1000
+      ],
+      "corrected_size": [
+        1320,
+        1000
+      ],
+      "method": "original",
+      "angle_degrees": 0.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "already_level",
+        "glyphs": 208,
+        "projection_gain": 1.069,
+        "peak_dominance": 2.167,
+        "median_glyph_height_px": 18.0
+      }
+    },
+    "raw": {
+      "char_errors": 4,
+      "chars": 251,
+      "word_errors": 1,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 4,
+      "chars": 251,
+      "word_errors": 1,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 4,
+      "chars": 251,
+      "word_errors": 1,
+      "words": 33,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  },
+  {
+    "type": "perspective",
+    "image": "1331-perspective.png",
+    "metadata": {
+      "original_size": [
+        1320,
+        1000
+      ],
+      "oriented_size": [
+        1320,
+        1000
+      ],
+      "corrected_size": [
+        1320,
+        1000
+      ],
+      "method": "original",
+      "angle_degrees": 0.0,
+      "corners": null,
+      "warnings": [
+        "No confident complete page boundary; no automatic crop applied.",
+        "Insufficient reliable text alignment for automatic deskew."
+      ],
+      "quality": {
+        "page_detection": "not_confident",
+        "deskew": "not_confident",
+        "glyphs": 177,
+        "projection_gain": 1.141,
+        "peak_dominance": 1.617,
+        "median_glyph_height_px": 14.4
+      }
+    },
+    "raw": {
+      "char_errors": 0,
+      "chars": 252,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "legacy": {
+      "char_errors": 0,
+      "chars": 252,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    },
+    "candidate": {
+      "char_errors": 0,
+      "chars": 252,
+      "word_errors": 0,
+      "words": 37,
+      "exact_fields": {
+        "document_id": true,
+        "date": true,
+        "quantity": true,
+        "sum": true
+      },
+      "empty": false
+    }
+  }
+]
