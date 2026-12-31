@@ -112,9 +112,13 @@ def rates(reference, recognized):
             "wer": distance(ref.split(), pred.split())/max(1,len(ref.split())),
             "reference_chars":len(ref), "reference_words":len(ref.split())}
 
-def worker(path, psm):
+def worker(path, psm, ocr, models_dir):
+    backend = None
+    if ocr == "rapidocr":
+        from fic.rapid import Rapid
+        backend = Rapid(models_dir)
     start = time.perf_counter()
-    doc=extract(path,Options(language=LANG,tessdata_dir=TESSDATA,psm=psm))
+    doc=extract(path,Options(language=LANG,tessdata_dir=TESSDATA,psm=psm),backend=backend)
     elapsed = time.perf_counter()-start
     # Linux ru_maxrss: KiB. Parent and max reaped child measured separately.
     print(json.dumps({"extract_seconds":elapsed,
@@ -127,15 +131,22 @@ def main():
     parser.add_argument("--out",type=Path,default=Path(".local/benchmark"))
     parser.add_argument("--psm",type=int,default=1)
     parser.add_argument("--worker",type=Path)
+    parser.add_argument("--ocr", choices=("tesseract","rapidocr"), default="tesseract")
+    parser.add_argument("--models-dir", type=Path)
     args=parser.parse_args()
+    if args.ocr=="rapidocr" and not args.models_dir:
+        parser.error("--ocr rapidocr requires --models-dir")
     if args.worker:
-        worker(args.worker,args.psm)
+        worker(args.worker,args.psm,args.ocr,args.models_dir)
         return
     args.out.mkdir(parents=True,exist_ok=True)
     records=[]
     for path, refs in make_inputs(args.out):
         start=time.perf_counter()
-        proc=subprocess.run([sys.executable,__file__,"--worker",str(path),"--psm",str(args.psm)],capture_output=True,text=True,check=True)
+        command=[sys.executable,__file__,"--worker",str(path),"--psm",str(args.psm),"--ocr",args.ocr]
+        if args.models_dir:
+            command.extend(["--models-dir",str(args.models_dir)])
+        proc=subprocess.run(command,capture_output=True,text=True,check=True)
         record=json.loads(proc.stdout)
         record["wall_seconds"]=time.perf_counter()-start
         record["fixture"]=path.name
@@ -154,7 +165,8 @@ def main():
                           "os":platform.system(),"cpu":cpu,"logical_cpus":os.cpu_count(),
                           "tesseract":subprocess.run(["tesseract","--version"],capture_output=True,text=True,check=True).stdout.splitlines()[0],
                           "pillow":version("Pillow"),"pypdfium2":version("pypdfium2"),
-                          "python_docx":version("python-docx"),"language":LANG,"psm":args.psm},
+                          "python_docx":version("python-docx"),"language":LANG,"psm":args.psm,"backend":args.ocr,
+                          **({"rapidocr":version("rapidocr"), "onnxruntime":version("onnxruntime")} if args.ocr=="rapidocr" else {})},
             "ocr_macro_average":{"cer":sum(p["cer"] for p in ocr_pages)/len(ocr_pages),
                                  "wer":sum(p["wer"] for p in ocr_pages)/len(ocr_pages),
                                  "pages":len(ocr_pages)},

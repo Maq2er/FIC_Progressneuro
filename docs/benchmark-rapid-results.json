@@ -1,0 +1,232 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "os": "Linux",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "logical_cpus": 9,
+    "tesseract": "tesseract 5.5.0",
+    "pillow": "13.0.0",
+    "pypdfium2": "5.13.0",
+    "python_docx": "1.2.0",
+    "language": "rus+eng",
+    "psm": 1,
+    "backend": "rapidocr",
+    "rapidocr": "3.10.1",
+    "onnxruntime": "1.32.0"
+  },
+  "ocr_macro_average": {
+    "cer": 0.12204416794433307,
+    "wer": 0.15938995215311005,
+    "pages": 8
+  },
+  "fixtures": [
+    {
+      "extract_seconds": 1.2774217510000199,
+      "peak_python_rss_mib": 360.984375,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "ocr",
+          "text": "Тестовый\nдокумент 2026\nОтчёт по выполненным задачам.\nПроверено 45 записей, ошибок нет.\nСрок подготовки: 15 января.\nИтог: материалы приняты.",
+          "cer": 0.0,
+          "wer": 0.0,
+          "reference_chars": 139,
+          "reference_words": 19,
+          "reference": "Тестовый документ 2026\nОтчёт по выполненным задачам.\nПроверено 45 записей, ошибок нет.\nСрок подготовки: 15 января.\nИтог: материалы приняты."
+        }
+      ],
+      "wall_seconds": 1.504602703000046,
+      "fixture": "clean-ru.png"
+    },
+    {
+      "extract_seconds": 1.1919067659999882,
+      "peak_python_rss_mib": 404.421875,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "ocr",
+          "text": "Test document 2026\nMonthly operations report.\nReviewed 45 records with no errors.\nDelivery date: 15 January.\nResult: documents accepted.",
+          "cer": 0.0,
+          "wer": 0.0,
+          "reference_chars": 136,
+          "reference_words": 19,
+          "reference": "Test document 2026\nMonthly operations report.\nReviewed 45 records with no errors.\nDelivery date: 15 January.\nResult: documents accepted."
+        }
+      ],
+      "wall_seconds": 1.431761880999943,
+      "fixture": "clean-en.png"
+    },
+    {
+      "extract_seconds": 1.2038548599999785,
+      "peak_python_rss_mib": 404.49609375,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "ocr",
+          "text": "Счёт / Invоiсе 2026\nМатериал / Iteт: рареr A4\nКоличество / Quantity: 45\nCyмма / Total: 12500 RUB\nСтатус / Status: approved",
+          "cer": 0.08196721311475409,
+          "wer": 0.18181818181818182,
+          "reference_chars": 122,
+          "reference_words": 22,
+          "reference": "Счёт / Invoice 2026\nМатериал / Item: paper A4\nКоличество / Quantity: 45\nСумма / Total: 12500 RUB\nСтатус / Status: approved"
+        }
+      ],
+      "wall_seconds": 1.5534701819999555,
+      "fixture": "mixed-ru-en.png"
+    },
+    {
+      "extract_seconds": 1.4984954340000058,
+      "peak_python_rss_mib": 395.46875,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "ocr",
+          "text": "Тестовый документ 2026\nОтчёт по выполненным задачам.\nПроверено 45 записей, ошибок нет.\nСрок подготовки: 15 января.\nИтог: материалы приняты.",
+          "cer": 0.0,
+          "wer": 0.0,
+          "reference_chars": 139,
+          "reference_words": 19,
+          "reference": "Тестовый документ 2026\nОтчёт по выполненным задачам.\nПроверено 45 записей, ошибок нет.\nСрок подготовки: 15 января.\nИтог: материалы приняты."
+        }
+      ],
+      "wall_seconds": 1.8450184439999475,
+      "fixture": "noisy-ru.jpg"
+    },
+    {
+      "extract_seconds": 1.5390806090000524,
+      "peak_python_rss_mib": 360.83203125,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "ocr",
+          "text": "Test document 2026\nMonthly operations report.\nReviewed 45 records with no errors.\nDelivery date: 15 January.\nResult: documents accepted.",
+          "cer": 0.0,
+          "wer": 0.0,
+          "reference_chars": 136,
+          "reference_words": 19,
+          "reference": "Test document 2026\nMonthly operations report.\nReviewed 45 records with no errors.\nDelivery date: 15 January.\nResult: documents accepted."
+        }
+      ],
+      "wall_seconds": 2.2921933190000345,
+      "fixture": "low-contrast-en.png"
+    },
+    {
+      "extract_seconds": 1.6393305829999463,
+      "peak_python_rss_mib": 360.51953125,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "ocr",
+          "text": "записей, ошибок нет.\nОтчёт по выполненным задачам.\nСрок подготовки: 15 января.\nИтог: материалы приняты.\nТестовый документ 2026\nПроверено 45",
+          "cer": 0.6402877697841727,
+          "wer": 0.6842105263157895,
+          "reference_chars": 139,
+          "reference_words": 19,
+          "reference": "Тестовый документ 2026\nОтчёт по выполненным задачам.\nПроверено 45 записей, ошибок нет.\nСрок подготовки: 15 января.\nИтог: материалы приняты."
+        }
+      ],
+      "wall_seconds": 1.9161096830000588,
+      "fixture": "rotated-ru.png"
+    },
+    {
+      "extract_seconds": 1.528879184999937,
+      "peak_python_rss_mib": 311.41796875,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "ocr",
+          "text": "Счёт / Invoice\n2026\npaper A4\nМатериал / Item:\n45\nКоличество / Quantity:\nСумма / Total:\n12500\nRUB\nСтатус / Status:\napproved",
+          "cer": 0.16393442622950818,
+          "wer": 0.22727272727272727,
+          "reference_chars": 122,
+          "reference_words": 22,
+          "reference": "Счёт / Invoice 2026\nМатериал / Item: paper A4\nКоличество / Quantity: 45\nСумма / Total: 12500 RUB\nСтатус / Status: approved"
+        }
+      ],
+      "wall_seconds": 2.018820018999918,
+      "fixture": "small-skewed-mixed.jpg"
+    },
+    {
+      "extract_seconds": 2.67400910799995,
+      "peak_python_rss_mib": 752.875,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "pdf_native",
+          "text": "Native PDF page 1",
+          "cer": 0.0,
+          "wer": 0.0,
+          "reference_chars": 17,
+          "reference_words": 4,
+          "reference": "Native PDF page 1"
+        },
+        {
+          "source": "ocr",
+          "text": "Счёт / Invоiсе 2026\nМатериал / Item: рареr A4\nКоличество / Quantity: 45\nCyммa / Total: 12500 RUB\nCтатус / Status: approved",
+          "cer": 0.09016393442622951,
+          "wer": 0.18181818181818182,
+          "reference_chars": 122,
+          "reference_words": 22,
+          "reference": "Счёт / Invoice 2026\nМатериал / Item: paper A4\nКоличество / Quantity: 45\nСумма / Total: 12500 RUB\nСтатус / Status: approved"
+        }
+      ],
+      "wall_seconds": 2.9972658740000497,
+      "fixture": "mixed.pdf"
+    },
+    {
+      "extract_seconds": 0.0003579429999263084,
+      "peak_python_rss_mib": 59.5859375,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "txt",
+          "text": "Тестовый документ 2026\nОтчёт по выполненным задачам.\nПроверено 45 записей, ошибок нет.\nСрок подготовки: 15 января.\nИтог: материалы приняты.",
+          "cer": 0.0,
+          "wer": 0.0,
+          "reference_chars": 139,
+          "reference_words": 19,
+          "reference": "Тестовый документ 2026\nОтчёт по выполненным задачам.\nПроверено 45 записей, ошибок нет.\nСрок подготовки: 15 января.\nИтог: материалы приняты."
+        }
+      ],
+      "wall_seconds": 0.09765412100000503,
+      "fixture": "native.txt"
+    },
+    {
+      "extract_seconds": 0.00036464299989802385,
+      "peak_python_rss_mib": 59.5859375,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "html",
+          "text": "Test document 2026\n\nMonthly operations report.",
+          "cer": 0.0,
+          "wer": 0.0,
+          "reference_chars": 45,
+          "reference_words": 6,
+          "reference": "Test document 2026 Monthly operations report."
+        }
+      ],
+      "wall_seconds": 0.08598995600004855,
+      "fixture": "native.html"
+    },
+    {
+      "extract_seconds": 0.04832736800005932,
+      "peak_python_rss_mib": 59.5859375,
+      "peak_ocr_child_rss_mib": 0.0,
+      "pages": [
+        {
+          "source": "docx",
+          "text": "Документ\n\nНаименование\tКоличество\nБумага\t45",
+          "cer": 0.0,
+          "wer": 0.0,
+          "reference_chars": 42,
+          "reference_words": 5,
+          "reference": "Документ Наименование Количество Бумага 45"
+        }
+      ],
+      "wall_seconds": 0.15632331599999816,
+      "fixture": "native.docx"
+    }
+  ]
+}

@@ -10,6 +10,8 @@ def main(argv=None):
     parser.add_argument("input", type=Path)
     parser.add_argument("-o", "--output", type=Path, help="Write UTF-8 output to a new file (default: stdout).")
     parser.add_argument("--format", choices=("json", "text"), default="json")
+    parser.add_argument("--ocr", choices=("tesseract","rapidocr"), default="tesseract", help="Explicit OCR backend (default: tesseract).")
+    parser.add_argument("--rapid-models-dir", type=Path, help="Local verified PP-OCRv5 Cyrillic models; required with --ocr rapidocr.")
     parser.add_argument("--lang", default="rus+eng", help="Tesseract language list, e.g. rus+eng or eng.")
     parser.add_argument("--tessdata-dir", help="Directory containing installed language packs.")
     parser.add_argument("--dpi", type=int, default=300)
@@ -31,7 +33,15 @@ def main(argv=None):
                         ocr_timeout=args.ocr_timeout)
         options = Options(args.lang, args.tessdata_dir, args.dpi, args.psm, args.encoding,
                           not args.native_only_mixed_pages, limits)
-        document = extract(args.input, options)
+        backend = None
+        if args.ocr == "rapidocr":
+            if args.rapid_models_dir is None:
+                raise ExtractionError("--ocr rapidocr requires --rapid-models-dir.")
+            if args.lang != "rus+eng":
+                raise ExtractionError("RapidOCR mode uses the fixed Cyrillic model; --lang applies only to Tesseract.")
+            from .rapid import Rapid
+            backend = Rapid(args.rapid_models_dir)
+        document = extract(args.input, options, backend=backend)
         result = json.dumps(document.as_dict(), ensure_ascii=False, indent=2) if args.format == "json" else document.as_text()
         if args.output:
             with args.output.open("x", encoding="utf-8") as stream:

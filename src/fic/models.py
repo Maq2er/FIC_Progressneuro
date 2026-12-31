@@ -58,6 +58,7 @@ class Page:
     ocr_supplement: str | None = None
     warnings: list[str] = field(default_factory=list)
     image_size: list[int] | None = None
+    ocr_engine: str | None = None
 
 @dataclass
 class Document:
@@ -66,6 +67,7 @@ class Document:
     format: str
     pages: list[Page]
     warnings: list[str] = field(default_factory=list)
+    chunks: list[dict] = field(default_factory=list)
 
     def as_dict(self):
         return asdict(self)

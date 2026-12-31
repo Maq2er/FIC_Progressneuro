@@ -12,6 +12,7 @@ from typing import Protocol
 from PIL import Image, UnidentifiedImageError
 from .models import Block, Document, ExtractionError, Limits, Options, Page
 from .ocr import OCR
+from .segment import chunks_for
 
 class OCRBackend(Protocol):
     """Image in, recognized text/attributed blocks/processed size out."""
@@ -184,7 +185,7 @@ def _image(path, options, backend):
                 text, blocks, size = backend.read(img, 1)
     except (UnidentifiedImageError, OSError, Image.DecompressionBombError, Image.DecompressionBombWarning) as e:
         raise ExtractionError("Unreadable or oversized image.") from e
-    return [Page(1, "ocr", text, blocks, warnings=[] if text.strip() else ["OCR found no recognized text."], image_size=size)]
+    return [Page(1, "ocr", text, blocks, warnings=[] if text.strip() else ["OCR found no recognized text."], image_size=size, ocr_engine=getattr(backend, "name", type(backend).__name__))]
 
 def _pdf(path, options, backend):
     import pypdfium2 as pdfium
@@ -243,9 +244,9 @@ def _pdf(path, options, backend):
                 note = [] if text.strip() else ["OCR found no recognized text."]
                 if visible_text:
                     result.append(Page(number, "pdf_hybrid", native, _paragraphs(native, number, "pdf_native") + blocks,
-                                       ocr_supplement=text, warnings=note + ["Supplemental OCR is full-page and may duplicate native text."], image_size=size))
+                                       ocr_supplement=text, warnings=note + ["Supplemental OCR is full-page and may duplicate native text."], image_size=size, ocr_engine=getattr(backend, "name", type(backend).__name__)))
                 else:
-                    result.append(Page(number, "ocr", text, blocks, warnings=note, image_size=size))
+                    result.append(Page(number, "ocr", text, blocks, warnings=note, image_size=size, ocr_engine=getattr(backend, "name", type(backend).__name__)))
             except ExtractionError as e:
                 raise ExtractionError(f"Page {number}: {e}") from e
             except (pdfium.PdfiumError, ValueError, OverflowError) as e:
@@ -280,7 +281,7 @@ def extract(path: str | Path, options: Options | None = None, *, backend: OCRBac
     total = sum(len(p.text) + len(p.ocr_supplement or "") for p in pages)
     if total > options.limits.max_text_chars:
         raise ExtractionError("Extracted text exceeds the configured document text limit.")
-    doc = Document("2.0", path.name, suffix.lstrip("."), pages)
+    doc = Document("2.0", path.name, suffix.lstrip("."), pages, chunks=chunks_for(pages))
     if not any(p.text.strip() or (p.ocr_supplement or "").strip() for p in pages):
         doc.warnings.append("No readable text recognized.")
     return doc

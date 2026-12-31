@@ -10,6 +10,7 @@ from PIL import Image, ImageOps
 from .models import Block, ExtractionError, Options
 
 class OCR:
+    name = "tesseract"
     def __init__(self, options: Options):
         self.options = options
         self.executable = None
