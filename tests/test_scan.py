@@ -162,6 +162,23 @@ class ScanTest(unittest.TestCase):
         w,h=prepared.image.size
         self.assertTrue(all(0<=b.bbox[0]<=b.bbox[2]<=w and 0<=b.bbox[1]<=b.bbox[3]<=h for b in blocks if b.bbox))
 
+    def test_small_print_uses_single_bounded_enlargement(self):
+        image=printed_page().resize((590,400),Image.Resampling.LANCZOS)
+        image=image.rotate(-5,Image.Resampling.BICUBIC,expand=True,fillcolor=(247,247,247))
+        source=image.tobytes()
+        scan=prepare_scan(image)
+        self.assertEqual(scan.metadata["method"],"auto-deskew")
+        self.assertAlmostEqual(scan.metadata["angle_degrees"],5,delta=1)
+        self.assertEqual(scan.metadata["quality"]["deskew_scale"],2.0)
+        self.assertGreater(scan.image.width,image.width*1.9)
+        self.assertEqual(source,image.tobytes())
+        limit=500_000
+        limited=prepare_scan(image,max_pixels=limit)
+        self.assertEqual(limited.metadata["method"],"auto-deskew")
+        self.assertEqual(limited.metadata["quality"]["deskew_scale"],1.0)
+        self.assertLessEqual(limited.image.width*limited.image.height,limit)
+        self.assertTrue(any("enlargement exceeds" in warning for warning in limited.metadata["warnings"]))
+
     def test_mode_validation(self):
         with self.assertRaises(ExtractionError):
             prepare_scan(Image.new("RGB",(100,100)),mode="invalid")

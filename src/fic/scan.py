@@ -193,7 +193,7 @@ def _warp(image, points, max_pixels, cv2, np):
 
 def _skew(gray, cv2, np):
     """Find a stable common text baseline via connected glyph projection."""
-    small,_ = _small(gray,cv2,1100)
+    small,source_scale = _small(gray,cv2,1100)
     height,width=small.shape
     if min(height,width)<80:
         return 0.0,{"deskew":"too_small"}
@@ -235,7 +235,8 @@ def _skew(gray, cv2, np):
     gain=scores[index]/max(1.0,baseline)
     distant=[score for candidate,score in zip(angles,scores) if abs(candidate-angle)>2]
     dominance=scores[index]/max(distant,default=1.0)
-    evidence={"glyphs":len(xy),"projection_gain":round(gain,3),"peak_dominance":round(dominance,3)}
+    evidence={"glyphs":len(xy),"projection_gain":round(gain,3),"peak_dominance":round(dominance,3),
+              "median_glyph_height_px":round(typical/source_scale,2)}
     if abs(angle)<.75:
         return 0.0,{"deskew":"already_level",**evidence}
     if abs(angle)>=20 or gain<1.17 or dominance<1.06:
@@ -243,16 +244,17 @@ def _skew(gray, cv2, np):
     return angle,{"deskew":"accepted",**evidence}
 
 
-def _rotate(image, angle, max_pixels, cv2, np):
+def _rotate(image, angle, max_pixels, cv2, np, *, scale=1.0):
     h,w=image.shape[:2]
-    matrix=cv2.getRotationMatrix2D(((w-1)/2,(h-1)/2),angle,1)
+    matrix=cv2.getRotationMatrix2D(((w-1)/2,(h-1)/2),angle,scale)
     bounds=np.float64([[0,0,1],[w-1,0,1],[w-1,h-1,1],[0,h-1,1]])@matrix.T
     low=np.floor(bounds.min(axis=0))
     high=np.ceil(bounds.max(axis=0))
     new_w,new_h=(high-low+1).astype(int)
     _pixels((int(new_w),int(new_h)),max_pixels)
     matrix[:,2]-=low
-    return cv2.warpAffine(image,matrix,(int(new_w),int(new_h)),flags=cv2.INTER_LINEAR,
+    interpolation=cv2.INTER_CUBIC if scale>1 else cv2.INTER_LINEAR
+    return cv2.warpAffine(image,matrix,(int(new_w),int(new_h)),flags=interpolation,
                           borderMode=cv2.BORDER_CONSTANT,borderValue=(255,255,255))
 
 
@@ -302,12 +304,24 @@ def prepare_scan(image: Image.Image, *, mode: str="auto", corners: list[list[flo
     angle,quality=_skew(cv2.cvtColor(raster,cv2.COLOR_RGB2GRAY),cv2,np)
     metadata["quality"].update(quality)
     if angle:
+        # Tiny printed glyphs lose detail when a second interpolation rotates
+        # them at their original resolution. Combine bounded 2x enlargement and
+        # deskew in one affine transform, rather than resampling twice.
+        scale=2.0 if quality.get("median_glyph_height_px",16)<16 else 1.0
         try:
-            raster=_rotate(raster,angle,max_pixels,cv2,np)
+            try:
+                raster=_rotate(raster,angle,max_pixels,cv2,np,scale=scale)
+            except ExtractionError:
+                if scale==1.0:
+                    raise
+                scale=1.0
+                metadata["warnings"].append("Small-text enlargement exceeds pixel limit; using original-resolution deskew.")
+                raster=_rotate(raster,angle,max_pixels,cv2,np)
         except ExtractionError:
             metadata["warnings"].append("Deskew would exceed pixel limit; rotation not applied.")
         else:
             metadata["angle_degrees"]=angle
+            metadata["quality"]["deskew_scale"]=scale
             metadata["method"]="auto-perspective+deskew" if metadata["corners"] else "auto-deskew"
     elif quality.get("deskew") not in ("already_level",):
         metadata["warnings"].append("Insufficient reliable text alignment for automatic deskew.")
