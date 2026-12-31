@@ -1,0 +1,245 @@
+[
+  {
+    "model": "Tesseract 5.5 fast + OSD",
+    "samples": [
+      {
+        "sample": "en-clean.png",
+        "cer": 0.0,
+        "wer": 0.0,
+        "seconds": 0.303
+      },
+      {
+        "sample": "mixed-lowres.jpg",
+        "cer": 2.19,
+        "wer": 8.0,
+        "seconds": 0.34
+      },
+      {
+        "sample": "mixed-rotated.png",
+        "cer": 1.09,
+        "wer": 4.0,
+        "seconds": 0.392
+      },
+      {
+        "sample": "mixed.png",
+        "cer": 0.0,
+        "wer": 0.0,
+        "seconds": 0.397
+      },
+      {
+        "sample": "ru-clean.png",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.326
+      },
+      {
+        "sample": "ru-columns.png",
+        "cer": 1.25,
+        "wer": 5.56,
+        "seconds": 0.366
+      },
+      {
+        "sample": "ru-faint.png",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.323
+      },
+      {
+        "sample": "ru-noisy.jpg",
+        "cer": 2.28,
+        "wer": 6.06,
+        "seconds": 0.33
+      },
+      {
+        "sample": "ru-perspective.jpg",
+        "cer": 13.24,
+        "wer": 21.21,
+        "seconds": 0.314
+      },
+      {
+        "sample": "ru-skew12.png",
+        "cer": 100.0,
+        "wer": 100.0,
+        "seconds": 0.451
+      },
+      {
+        "sample": "ru-table.png",
+        "cer": 7.81,
+        "wer": 14.29,
+        "seconds": 0.245
+      },
+      {
+        "sample": "ru-upside-down.png",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.344
+      }
+    ],
+    "median_seconds": 0.335,
+    "mean_cer": 10.77,
+    "mean_wer": 14.0175,
+    "max_rss_kb": 77960
+  },
+  {
+    "model": "Tesseract 5.5 best + OSD",
+    "samples": [
+      {
+        "sample": "en-clean.png",
+        "cer": 0.0,
+        "wer": 0.0,
+        "seconds": 0.404
+      },
+      {
+        "sample": "mixed-lowres.jpg",
+        "cer": 1.09,
+        "wer": 4.0,
+        "seconds": 0.405
+      },
+      {
+        "sample": "mixed-rotated.png",
+        "cer": 1.09,
+        "wer": 4.0,
+        "seconds": 0.598
+      },
+      {
+        "sample": "mixed.png",
+        "cer": 1.09,
+        "wer": 4.0,
+        "seconds": 0.517
+      },
+      {
+        "sample": "ru-clean.png",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.54
+      },
+      {
+        "sample": "ru-columns.png",
+        "cer": 1.67,
+        "wer": 8.33,
+        "seconds": 0.526
+      },
+      {
+        "sample": "ru-faint.png",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.458
+      },
+      {
+        "sample": "ru-noisy.jpg",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.439
+      },
+      {
+        "sample": "ru-perspective.jpg",
+        "cer": 13.7,
+        "wer": 21.21,
+        "seconds": 0.449
+      },
+      {
+        "sample": "ru-skew12.png",
+        "cer": 100.0,
+        "wer": 100.0,
+        "seconds": 0.378
+      },
+      {
+        "sample": "ru-table.png",
+        "cer": 1.56,
+        "wer": 4.76,
+        "seconds": 0.295
+      },
+      {
+        "sample": "ru-upside-down.png",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.567
+      }
+    ],
+    "median_seconds": 0.4535,
+    "mean_cer": 10.17,
+    "mean_wer": 13.201666666666666,
+    "max_rss_kb": 92828
+  },
+  {
+    "model": "RapidOCR 3.10.1 PP-OCRv5 Cyrillic",
+    "samples": [
+      {
+        "sample": "en-clean.png",
+        "cer": 0.0,
+        "wer": 0.0,
+        "seconds": 0.41
+      },
+      {
+        "sample": "mixed-lowres.jpg",
+        "cer": 2.19,
+        "wer": 8.0,
+        "seconds": 0.332
+      },
+      {
+        "sample": "mixed-rotated.png",
+        "cer": 65.57,
+        "wer": 76.0,
+        "seconds": 0.377
+      },
+      {
+        "sample": "mixed.png",
+        "cer": 3.28,
+        "wer": 16.0,
+        "seconds": 0.38
+      },
+      {
+        "sample": "ru-clean.png",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.324
+      },
+      {
+        "sample": "ru-columns.png",
+        "cer": 66.25,
+        "wer": 72.22,
+        "seconds": 0.654
+      },
+      {
+        "sample": "ru-faint.png",
+        "cer": 3.2,
+        "wer": 15.15,
+        "seconds": 0.395
+      },
+      {
+        "sample": "ru-noisy.jpg",
+        "cer": 0.91,
+        "wer": 6.06,
+        "seconds": 0.38
+      },
+      {
+        "sample": "ru-perspective.jpg",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.378
+      },
+      {
+        "sample": "ru-skew12.png",
+        "cer": 0.46,
+        "wer": 3.03,
+        "seconds": 0.452
+      },
+      {
+        "sample": "ru-table.png",
+        "cer": 0.0,
+        "wer": 0.0,
+        "seconds": 0.347
+      },
+      {
+        "sample": "ru-upside-down.png",
+        "cer": 76.26,
+        "wer": 96.97,
+        "seconds": 0.346
+      }
+    ],
+    "median_seconds": 0.379,
+    "mean_cer": 18.253333333333334,
+    "mean_wer": 24.9575,
+    "max_rss_kb": 554300
+  }
+]

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fic-progressneuro"
+version = "2.0.0"
+description = "Local CPU document extraction and OCR with traceable results"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "Pillow>=11,<14",
+  "pypdfium2>=4.30,<6",
+  "python-docx>=1.1,<2",
+]
+
+[project.scripts]
+fic = "fic.cli:main"
+fic-web = "fic.web:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+benchmark = ["reportlab>=4,<5"]
+rapid = ["rapidocr==3.10.1", "onnxruntime>=1.20,<2"]
+
+[tool.setuptools.package-data]
+fic = ["web_static/*"]
