@@ -56,6 +56,10 @@ ERROR_TEXT = {
     'RapidOCR optional dependency missing': 'Не установлены дополнительные зависимости RapidOCR.',
     'Could not initialize RapidOCR': 'Не удалось запустить локальные модели RapidOCR.',
     'RapidOCR failed': 'RapidOCR не смог распознать изображение.',
+    'Scan mode accepts': 'Режим сканирования принимает фото PNG или JPEG.',
+    'Invalid scan geometry': 'Не удалось исправить геометрию: проверьте углы и режим.',
+    'Scan export exceeds': 'Размер исправленного скана превышает лимит экспорта.',
+    'OpenCV': 'Для коррекции сканов установите локальное дополнение scan.',
 }
 WARNINGS = {
     'No readable text recognized.': 'В документе не найден читаемый текст.',
@@ -120,6 +124,7 @@ class Workspace(ThreadingHTTPServer):
         self.rapid_models = rapid_models
         self.rapid_ready = rapid_available(rapid_models)
         self.tess_ready = tess_available(options.tessdata_dir)
+        self.scanner_ready = importlib.util.find_spec('cv2') is not None
         self.processing = threading.Lock()
         super().__init__(('127.0.0.1', port), Handler)
 
@@ -171,7 +176,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.path == '/api/config':
             return self._json(200, {'version': __version__, 'maxBytes': self.server.options.limits.max_file_bytes,
                                     'formats': sorted(SUPPORTED), 'rapidReady': self.server.rapid_ready,
-                                    'tessReady': self.server.tess_ready})
+                                    'tessReady': self.server.tess_ready, 'scannerReady': self.server.scanner_ready})
         if self.path in STATIC_FILES:
             file, media = STATIC_FILES[self.path]
             return self._send(200, (STATIC / file).read_bytes(), media)
@@ -181,8 +186,9 @@ class Handler(BaseHTTPRequestHandler):
         if (not self._host() or self.headers.get_all('Origin') != [self.server.origin]
                 or self.headers.get_all('X-FIC-Request') != ['1']):
             return self._error(403, 'Запрос не относится к локальному интерфейсу FIC.')
-        if self.path != '/api/extract':
+        if self.path not in {'/api/extract', '/api/scan'}:
             return self._error(404, 'Страница не найдена.')
+        scanning = self.path == '/api/scan'
         lengths = self.headers.get_all('Content-Length') or []
         if self.headers.get('Transfer-Encoding') or len(lengths) != 1 or not re.fullmatch('[0-9]{1,10}', lengths[0]):
             return self._error(411, 'Нужен корректный размер файла.')
@@ -192,17 +198,39 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get_all('Content-Type') != ['application/octet-stream']:
             return self._error(415, 'Ожидается бинарное содержимое файла.')
         engine = self.headers.get('X-FIC-Engine')
-        if engine not in {'tesseract', 'rapidocr'}:
+        if engine not in ({'tesseract', 'rapidocr', 'auto', 'compare'} if scanning else {'tesseract', 'rapidocr'}):
             return self._error(400, 'Неизвестный движок OCR.')
         encoding = self.headers.get('X-FIC-Encoding', 'utf-8-sig')
         if encoding not in {'utf-8-sig', 'cp1251'}:
             return self._error(400, 'Неизвестная кодировка текста.')
-        if engine == 'rapidocr' and not self.server.rapid_ready:
+        if engine in {'rapidocr', 'compare'} and not self.server.rapid_ready:
             return self._error(400, 'Локальные модели RapidOCR не готовы.')
         try:
             filename = safe_name(self.headers.get('X-FIC-Filename', ''))
         except ValueError as exc:
             return self._error(400, str(exc))
+        scan_mode, corners = None, None
+        if scanning:
+            if Path(filename).suffix.lower() not in {'.png', '.jpg', '.jpeg'}:
+                return self._error(400, 'Режим сканирования принимает фото PNG или JPEG.')
+            scan_mode = self.headers.get('X-FIC-Scan-Mode', 'auto')
+            if scan_mode not in {'auto', 'original', 'manual'}:
+                return self._error(400, 'Неизвестный режим коррекции.')
+            if scan_mode != 'original' and not self.server.scanner_ready:
+                return self._error(400, 'Для коррекции сканов установите локальное дополнение scan.')
+            if scan_mode == 'manual':
+                try:
+                    raw = self.headers.get('X-FIC-Corners', '')
+                    if len(raw) > 512:
+                        raise ValueError()
+                    corners = json.loads(raw)
+                    if (not isinstance(corners, list) or len(corners) != 4 or
+                            any(not isinstance(point, list) or len(point) != 2 or
+                                any(type(value) not in (int, float) or not math.isfinite(value) or not 0 <= value <= 1
+                                    for value in point) for point in corners)):
+                        raise ValueError()
+                except (ValueError, TypeError, OverflowError):
+                    return self._error(400, 'Нужны четыре корректных угла фотографии.')
         if not self.server.processing.acquire(blocking=False):
             return self._error(409, 'Другой документ уже обрабатывается. Подождите и повторите.')
         try:
@@ -219,7 +247,7 @@ class Handler(BaseHTTPRequestHandler):
                 if left:
                     status, response = 400, {'error': 'Передача файла прервана.'}
                 else:
-                    status, response = run_worker(path, self.server.options, engine, self.server.rapid_models, encoding)
+                    status, response = run_worker(path, self.server.options, engine, self.server.rapid_models if self.server.rapid_ready else None, encoding, scan_mode=scan_mode, corners=corners)
         except ExtractionError as exc:
             status, response = 422, {'error': expected_error(exc)}
         except (OSError, ValueError, TimeoutError):
@@ -235,13 +263,17 @@ class Handler(BaseHTTPRequestHandler):
         self._json(status, response)
 
 
-def run_worker(path: Path, options: Options, engine: str, rapid_models: Path | None, encoding: str = "utf-8-sig"):
+def run_worker(path: Path, options: Options, engine: str, rapid_models: Path | None, encoding: str = "utf-8-sig", *, scan_mode: str | None = None, corners=None):
     # Isolate parsing/ONNX execution in a child with a whole-document deadline.
     args = [sys.executable, '-m', 'fic.web', '--worker', str(path), '--engine', engine, '--encoding', encoding]
     if options.tessdata_dir:
         args += ['--tessdata-dir', options.tessdata_dir]
     if rapid_models is not None:
         args += ['--rapid-models-dir', str(rapid_models)]
+    if scan_mode is not None:
+        args += ['--scan-mode', scan_mode]
+        if corners is not None:
+            args += ['--corners', json.dumps(corners, allow_nan=False)]
     with subprocess.Popen(args, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
                           start_new_session=(os.name != 'nt')) as job:
         try:
@@ -305,20 +337,33 @@ def pdf_preview(path: Path):
         return None
 
 
-def worker(path: Path, options: Options, engine: str, models: Path | None):
+def worker(path: Path, options: Options, engine: str, models: Path | None, *, scan_mode: str | None = None, corners=None):
     # Output is an internal bounded JSON message; ignore library logging.
     try:
-        backend = None
-        if engine == 'rapidocr':
-            from .rapid import Rapid
-            backend = Rapid(models)
         start = time.perf_counter()
-        document = extract(path, options, backend=backend)
-        elapsed = round(time.perf_counter() - start, 3)
-        result = {'status': 200, 'document': document.as_dict(), 'text': document.as_text(), 'elapsedSeconds': elapsed,
-                  'warnings': [WARNINGS.get(w, 'Обработка завершена с предупреждением.') for w in document.warnings],
-                  'pageWarnings': [[WARNINGS.get(w, 'Проверьте результат обработки страницы.') for w in p.warnings] for p in document.pages],
-                  'pdfPreview': pdf_preview(path)}
+        if scan_mode is not None:
+            from .scan_tool import scan_document
+            scanned = scan_document(path, options, engine=engine, models_dir=models, mode=scan_mode, corners=corners)
+            document = scanned.document
+            elapsed = round(time.perf_counter() - start, 3)
+            result = {'status': 200, 'document': document.as_dict(), 'text': document.as_text(), 'elapsedSeconds': elapsed,
+                      'warnings': [WARNINGS.get(w, 'Обработка завершена с предупреждением.') for w in document.warnings],
+                      'pageWarnings': [[WARNINGS.get(w, 'Проверьте результат обработки страницы.') for w in p.warnings] for p in document.pages],
+                      'pdfPreview': None, 'scan': scanned.scan, 'review': scanned.review,
+                      'scanPreview': base64.b64encode(scanned.png).decode('ascii'),
+                      'scanPdf': base64.b64encode(scanned.pdf).decode('ascii'),
+                      'searchablePdf': base64.b64encode(scanned.searchable_pdf).decode('ascii') if scanned.searchable_pdf is not None else None}
+        else:
+            backend = None
+            if engine == 'rapidocr':
+                from .rapid import Rapid
+                backend = Rapid(models)
+            document = extract(path, options, backend=backend)
+            elapsed = round(time.perf_counter() - start, 3)
+            result = {'status': 200, 'document': document.as_dict(), 'text': document.as_text(), 'elapsedSeconds': elapsed,
+                      'warnings': [WARNINGS.get(w, 'Обработка завершена с предупреждением.') for w in document.warnings],
+                      'pageWarnings': [[WARNINGS.get(w, 'Проверьте результат обработки страницы.') for w in p.warnings] for p in document.pages],
+                      'pdfPreview': pdf_preview(path)}
     except ExtractionError as exc:
         result = {'status': 422, 'error': expected_error(exc)}
     except Exception:
@@ -333,11 +378,14 @@ def main(argv=None):
     parser.add_argument('--tessdata-dir')
     parser.add_argument('--rapid-models-dir', type=Path)
     parser.add_argument('--worker', type=Path, help=argparse.SUPPRESS)
-    parser.add_argument('--engine', choices=('tesseract', 'rapidocr'), default='tesseract', help=argparse.SUPPRESS)
+    parser.add_argument('--engine', choices=('tesseract', 'rapidocr', 'auto', 'compare'), default='tesseract', help=argparse.SUPPRESS)
     parser.add_argument('--encoding', choices=('utf-8-sig', 'cp1251'), default='utf-8-sig', help=argparse.SUPPRESS)
+    parser.add_argument('--scan-mode', choices=('auto','original','manual'), help=argparse.SUPPRESS)
+    parser.add_argument('--corners', help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
     if args.worker is not None:
-        return worker(args.worker, Options(tessdata_dir=args.tessdata_dir, encoding=args.encoding), args.engine, args.rapid_models_dir)
+        corners = json.loads(args.corners) if args.corners else None
+        return worker(args.worker, Options(tessdata_dir=args.tessdata_dir, encoding=args.encoding), args.engine, args.rapid_models_dir, scan_mode=args.scan_mode, corners=corners)
     if not 1 <= args.port <= 65535:
         parser.error('port must be 1..65535')
     with Workspace(args.port, Options(tessdata_dir=args.tessdata_dir), args.rapid_models_dir) as server:

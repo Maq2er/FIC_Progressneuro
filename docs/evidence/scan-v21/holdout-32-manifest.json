@@ -1,0 +1,526 @@
+[
+  {
+    "image": "1300-clean.png",
+    "type": "clean",
+    "reference": "Журнал учёта\nПроведена проверка печатных форм.\nНомер  PN-611300\nДата  2026-11-04\nКоличество  90\nСумма  41361,09\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611300",
+      "date": "2026-11-04",
+      "quantity": "90",
+      "sum": "41361,09"
+    },
+    "settings": {}
+  },
+  {
+    "image": "1301-clean.png",
+    "type": "clean",
+    "reference": "Отчёт о проверке / Test\nПроведена проверка условных поставок.\nTraining record. All amounts are fictional.\nНомер / ID: PN-611301\nДата / Date: 2026-01-26\nКоличество / Qty: 78\nСумма / Total: 4808,40\nРезультат сверки отмечен в сводном листе.\nПроверка completed. Status: accepted.",
+    "fields": {
+      "document_id": "PN-611301",
+      "date": "2026-01-26",
+      "quantity": "78",
+      "sum": "4808,40"
+    },
+    "settings": {}
+  },
+  {
+    "image": "1302-clean.png",
+    "type": "clean",
+    "reference": "Учебный счёт\nНомер: PN-611302\nДата: 2026-07-25\nКоличество: 52\nСумма: 44475,23\nПроведена проверка внутренних заявок.\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611302",
+      "date": "2026-07-25",
+      "quantity": "52",
+      "sum": "44475,23"
+    },
+    "settings": {}
+  },
+  {
+    "image": "1303-clean.png",
+    "type": "clean",
+    "reference": "Record register\nReview of archive material completed.\nID  PN-611303\nDate  2026-07-20\nQuantity  81\nTotal  69585.63\nAll records were prepared as training examples.\nThe review result appears in the summary sheet.\nThe material contains no actual personal records.",
+    "fields": {
+      "document_id": "PN-611303",
+      "date": "2026-07-20",
+      "quantity": "81",
+      "sum": "69585.63"
+    },
+    "settings": {}
+  },
+  {
+    "image": "1304-combined.jpg",
+    "type": "combined",
+    "reference": "Журнал учёта\nПроведена проверка внутренних заявок.\nНомер  PN-611304\nДата  2026-08-13\nКоличество  11\nСумма  27939,47\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611304",
+      "date": "2026-08-13",
+      "quantity": "11",
+      "sum": "27939,47"
+    },
+    "settings": {
+      "scale": 0.49036956318970576,
+      "degrees": -4.186347491376649,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1305-combined.jpg",
+    "type": "combined",
+    "reference": "Отчёт о проверке / Test\nПроведена проверка учебных образцов.\nTraining record. All amounts are fictional.\nНомер / ID: PN-611305\nДата / Date: 2026-10-23\nКоличество / Qty: 35\nСумма / Total: 14614,75\nРезультат сверки отмечен в сводном листе.\nПроверка completed. Status: accepted.",
+    "fields": {
+      "document_id": "PN-611305",
+      "date": "2026-10-23",
+      "quantity": "35",
+      "sum": "14614,75"
+    },
+    "settings": {
+      "scale": 0.5996398538560921,
+      "degrees": -5.249767005520059,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1306-combined.jpg",
+    "type": "combined",
+    "reference": "Учебный счёт\nНомер: PN-611306\nДата: 2026-01-20\nКоличество: 16\nСумма: 40053,85\nПроведена проверка печатных форм.\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611306",
+      "date": "2026-01-20",
+      "quantity": "16",
+      "sum": "40053,85"
+    },
+    "settings": {
+      "scale": 0.6177446944427162,
+      "degrees": -4.752751459673076,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1307-combined.jpg",
+    "type": "combined",
+    "reference": "Record register\nReview of internal requests completed.\nID  PN-611307\nDate  2026-12-23\nQuantity  37\nTotal  33667.65\nAll records were prepared as training examples.\nThe review result appears in the summary sheet.\nThe material contains no actual personal records.",
+    "fields": {
+      "document_id": "PN-611307",
+      "date": "2026-12-23",
+      "quantity": "37",
+      "sum": "33667.65"
+    },
+    "settings": {
+      "scale": 0.5360003816548474,
+      "degrees": 5.450044313897444,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1308-combined.jpg",
+    "type": "combined",
+    "reference": "Отчёт о проверке\nПроведена проверка печатных форм.\nВсе записи подготовлены для учебного примера.\nНомер: PN-611308\nДата: 2026-10-26\nКоличество: 43\nСумма: 24800,87\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611308",
+      "date": "2026-10-26",
+      "quantity": "43",
+      "sum": "24800,87"
+    },
+    "settings": {
+      "scale": 0.5151856158319634,
+      "degrees": 3.376021995241791,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1309-combined.jpg",
+    "type": "combined",
+    "reference": "Учебный счёт\nНомер: PN-611309\nДата: 2026-05-06\nКоличество: 76\nСумма: 87339,82\nПроведена проверка учебных образцов.\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611309",
+      "date": "2026-05-06",
+      "quantity": "76",
+      "sum": "87339,82"
+    },
+    "settings": {
+      "scale": 0.50645492282523,
+      "degrees": 3.118247498188523,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1310-combined.jpg",
+    "type": "combined",
+    "reference": "Журнал учёта / Test\nПроведена проверка внутренних заявок.\nНомер / ID  PN-611310\nДата / Date  2026-06-05\nКоличество / Qty  72\nСумма / Total  14849,74\nTraining record. All amounts are fictional.\nРезультат сверки отмечен в сводном листе.\nПроверка completed. Status: accepted.",
+    "fields": {
+      "document_id": "PN-611310",
+      "date": "2026-06-05",
+      "quantity": "72",
+      "sum": "14849,74"
+    },
+    "settings": {
+      "scale": 0.5633808915553314,
+      "degrees": 4.5361329558618735,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1311-combined.jpg",
+    "type": "combined",
+    "reference": "Отчёт о проверке\nПроведена проверка архивных материалов.\nВсе записи подготовлены для учебного примера.\nНомер: PN-611311\nДата: 2026-12-18\nКоличество: 71\nСумма: 18136,19\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611311",
+      "date": "2026-12-18",
+      "quantity": "71",
+      "sum": "18136,19"
+    },
+    "settings": {
+      "scale": 0.5843880996653695,
+      "degrees": 3.335680195645379,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1312-combined.jpg",
+    "type": "combined",
+    "reference": "Training invoice\nID: PN-611312\nDate: 2026-01-28\nQuantity: 94\nTotal: 10990.38\nReview of summary tables completed.\nAll records were prepared as training examples.\nThe review result appears in the summary sheet.\nThe material contains no actual personal records.",
+    "fields": {
+      "document_id": "PN-611312",
+      "date": "2026-01-28",
+      "quantity": "94",
+      "sum": "10990.38"
+    },
+    "settings": {
+      "scale": 0.6205896006293412,
+      "degrees": -4.659046665060899,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1313-combined.jpg",
+    "type": "combined",
+    "reference": "Журнал учёта\nПроведена проверка учебных образцов.\nНомер  PN-611313\nДата  2026-09-05\nКоличество  11\nСумма  62226,45\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611313",
+      "date": "2026-09-05",
+      "quantity": "11",
+      "sum": "62226,45"
+    },
+    "settings": {
+      "scale": 0.6302255192520959,
+      "degrees": -3.644352235844611,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1314-combined.jpg",
+    "type": "combined",
+    "reference": "Отчёт о проверке\nПроведена проверка архивных материалов.\nВсе записи подготовлены для учебного примера.\nНомер: PN-611314\nДата: 2026-07-08\nКоличество: 69\nСумма: 35540,30\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611314",
+      "date": "2026-07-08",
+      "quantity": "69",
+      "sum": "35540,30"
+    },
+    "settings": {
+      "scale": 0.5741529206049814,
+      "degrees": 3.1284746708280853,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1315-combined.jpg",
+    "type": "combined",
+    "reference": "Учебный счёт / Test\nНомер / ID: PN-611315\nДата / Date: 2026-03-05\nКоличество / Qty: 82\nСумма / Total: 32595,69\nПроведена проверка сводных таблиц.\nTraining record. All amounts are fictional.\nРезультат сверки отмечен в сводном листе.\nПроверка completed. Status: accepted.",
+    "fields": {
+      "document_id": "PN-611315",
+      "date": "2026-03-05",
+      "quantity": "82",
+      "sum": "32595,69"
+    },
+    "settings": {
+      "scale": 0.535000785095776,
+      "degrees": -5.080663368441993,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1316-combined.jpg",
+    "type": "combined",
+    "reference": "Журнал учёта\nПроведена проверка печатных форм.\nНомер  PN-611316\nДата  2026-04-10\nКоличество  31\nСумма  29957,96\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611316",
+      "date": "2026-04-10",
+      "quantity": "31",
+      "sum": "29957,96"
+    },
+    "settings": {
+      "scale": 0.6269164575968484,
+      "degrees": 3.3649343932130815,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1317-combined.jpg",
+    "type": "combined",
+    "reference": "Review report\nReview of training samples completed.\nAll records were prepared as training examples.\nID: PN-611317\nDate: 2026-08-16\nQuantity: 68\nTotal: 68253.24\nThe review result appears in the summary sheet.\nThe material contains no actual personal records.",
+    "fields": {
+      "document_id": "PN-611317",
+      "date": "2026-08-16",
+      "quantity": "68",
+      "sum": "68253.24"
+    },
+    "settings": {
+      "scale": 0.5588764434371308,
+      "degrees": 4.945400721900021,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1318-combined.jpg",
+    "type": "combined",
+    "reference": "Учебный счёт\nНомер: PN-611318\nДата: 2026-10-16\nКоличество: 12\nСумма: 5447,83\nПроведена проверка внутренних заявок.\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611318",
+      "date": "2026-10-16",
+      "quantity": "12",
+      "sum": "5447,83"
+    },
+    "settings": {
+      "scale": 0.6038928565936229,
+      "degrees": -4.241778054019698,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1319-combined.jpg",
+    "type": "combined",
+    "reference": "Журнал учёта\nПроведена проверка архивных материалов.\nНомер  PN-611319\nДата  2026-06-28\nКоличество  61\nСумма  44981,18\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611319",
+      "date": "2026-06-28",
+      "quantity": "61",
+      "sum": "44981,18"
+    },
+    "settings": {
+      "scale": 0.5551634016874663,
+      "degrees": -3.579870188413336,
+      "blur": 0.8,
+      "jpeg_quality": 30
+    }
+  },
+  {
+    "image": "1320-skew.png",
+    "type": "skew",
+    "reference": "Журнал учёта\nПроведена проверка печатных форм.\nНомер  PN-611320\nДата  2026-03-27\nКоличество  21\nСумма  65876,12\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611320",
+      "date": "2026-03-27",
+      "quantity": "21",
+      "sum": "65876,12"
+    },
+    "settings": {
+      "degrees": 5.765579687535196
+    }
+  },
+  {
+    "image": "1321-skew.png",
+    "type": "skew",
+    "reference": "Отчёт о проверке / Test\nПроведена проверка внутренних заявок.\nTraining record. All amounts are fictional.\nНомер / ID: PN-611321\nДата / Date: 2026-11-19\nКоличество / Qty: 93\nСумма / Total: 80495,65\nРезультат сверки отмечен в сводном листе.\nПроверка completed. Status: accepted.",
+    "fields": {
+      "document_id": "PN-611321",
+      "date": "2026-11-19",
+      "quantity": "93",
+      "sum": "80495,65"
+    },
+    "settings": {
+      "degrees": 4.324723801455279
+    }
+  },
+  {
+    "image": "1322-skew.png",
+    "type": "skew",
+    "reference": "Учебный счёт\nНомер: PN-611322\nДата: 2026-03-24\nКоличество: 22\nСумма: 76481,09\nПроведена проверка печатных форм.\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611322",
+      "date": "2026-03-24",
+      "quantity": "22",
+      "sum": "76481,09"
+    },
+    "settings": {
+      "degrees": 4.394017109408944
+    }
+  },
+  {
+    "image": "1323-skew.png",
+    "type": "skew",
+    "reference": "Record register\nReview of test supplies completed.\nID  PN-611323\nDate  2026-12-23\nQuantity  35\nTotal  24917.49\nAll records were prepared as training examples.\nThe review result appears in the summary sheet.\nThe material contains no actual personal records.",
+    "fields": {
+      "document_id": "PN-611323",
+      "date": "2026-12-23",
+      "quantity": "35",
+      "sum": "24917.49"
+    },
+    "settings": {
+      "degrees": -5.816891200023629
+    }
+  },
+  {
+    "image": "1324-skew.png",
+    "type": "skew",
+    "reference": "Отчёт о проверке\nПроведена проверка сводных таблиц.\nВсе записи подготовлены для учебного примера.\nНомер: PN-611324\nДата: 2026-03-02\nКоличество: 42\nСумма: 7520,76\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611324",
+      "date": "2026-03-02",
+      "quantity": "42",
+      "sum": "7520,76"
+    },
+    "settings": {
+      "degrees": 3.444478531578568
+    }
+  },
+  {
+    "image": "1325-skew.png",
+    "type": "skew",
+    "reference": "Учебный счёт\nНомер: PN-611325\nДата: 2026-09-27\nКоличество: 32\nСумма: 61657,99\nПроведена проверка внутренних заявок.\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611325",
+      "date": "2026-09-27",
+      "quantity": "32",
+      "sum": "61657,99"
+    },
+    "settings": {
+      "degrees": 5.325929937750633
+    }
+  },
+  {
+    "image": "1326-skew.png",
+    "type": "skew",
+    "reference": "Журнал учёта / Test\nПроведена проверка печатных форм.\nНомер / ID  PN-611326\nДата / Date  2026-07-26\nКоличество / Qty  17\nСумма / Total  4799,71\nTraining record. All amounts are fictional.\nРезультат сверки отмечен в сводном листе.\nПроверка completed. Status: accepted.",
+    "fields": {
+      "document_id": "PN-611326",
+      "date": "2026-07-26",
+      "quantity": "17",
+      "sum": "4799,71"
+    },
+    "settings": {
+      "degrees": 2.83564745979524
+    }
+  },
+  {
+    "image": "1327-skew.png",
+    "type": "skew",
+    "reference": "Отчёт о проверке\nПроведена проверка учебных образцов.\nВсе записи подготовлены для учебного примера.\nНомер: PN-611327\nДата: 2026-05-10\nКоличество: 43\nСумма: 67693,82\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611327",
+      "date": "2026-05-10",
+      "quantity": "43",
+      "sum": "67693,82"
+    },
+    "settings": {
+      "degrees": 5.972386324761207
+    }
+  },
+  {
+    "image": "1328-perspective.png",
+    "type": "perspective",
+    "reference": "Журнал учёта\nПроведена проверка внутренних заявок.\nНомер  PN-611328\nДата  2026-06-15\nКоличество  72\nСумма  9271,22\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611328",
+      "date": "2026-06-15",
+      "quantity": "72",
+      "sum": "9271,22"
+    },
+    "settings": {
+      "inverse_homography": [
+        1.0,
+        -0.07868173520149228,
+        24,
+        0.05496465001365334,
+        1.05,
+        0,
+        0.00013690603999864817,
+        -4.798459550918302e-05
+      ]
+    }
+  },
+  {
+    "image": "1329-perspective.png",
+    "type": "perspective",
+    "reference": "Отчёт о проверке / Test\nПроведена проверка архивных материалов.\nTraining record. All amounts are fictional.\nНомер / ID: PN-611329\nДата / Date: 2026-03-22\nКоличество / Qty: 25\nСумма / Total: 67680,53\nРезультат сверки отмечен в сводном листе.\nПроверка completed. Status: accepted.",
+    "fields": {
+      "document_id": "PN-611329",
+      "date": "2026-03-22",
+      "quantity": "25",
+      "sum": "67680,53"
+    },
+    "settings": {
+      "inverse_homography": [
+        1.0,
+        -0.10574210829919944,
+        24,
+        0.07909951186549895,
+        1.05,
+        0,
+        9.231544440051549e-05,
+        -5.875042253196396e-05
+      ]
+    }
+  },
+  {
+    "image": "1330-perspective.png",
+    "type": "perspective",
+    "reference": "Учебный счёт\nНомер: PN-611330\nДата: 2026-08-21\nКоличество: 69\nСумма: 77199,94\nПроведена проверка внутренних заявок.\nВсе записи подготовлены для учебного примера.\nРезультат сверки отмечен в сводном листе.\nМатериал не содержит сведений о реальных лицах.",
+    "fields": {
+      "document_id": "PN-611330",
+      "date": "2026-08-21",
+      "quantity": "69",
+      "sum": "77199,94"
+    },
+    "settings": {
+      "inverse_homography": [
+        1.0,
+        -0.07345678679479933,
+        24,
+        0.0556472418645227,
+        1.05,
+        0,
+        0.00011592907761576545,
+        -2.5489502282097953e-05
+      ]
+    }
+  },
+  {
+    "image": "1331-perspective.png",
+    "type": "perspective",
+    "reference": "Record register\nReview of test supplies completed.\nID  PN-611331\nDate  2026-07-17\nQuantity  24\nTotal  16536.11\nAll records were prepared as training examples.\nThe review result appears in the summary sheet.\nThe material contains no actual personal records.",
+    "fields": {
+      "document_id": "PN-611331",
+      "date": "2026-07-17",
+      "quantity": "24",
+      "sum": "16536.11"
+    },
+    "settings": {
+      "inverse_homography": [
+        1.0,
+        -0.09439145230693416,
+        24,
+        0.047768304755634074,
+        1.05,
+        0,
+        0.00010494930887159341,
+        -4.554322919152271e-05
+      ]
+    }
+  }
+]

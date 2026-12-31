@@ -1,0 +1,38 @@
+{
+  "files": [
+    "en-clean.png",
+    "mixed.png",
+    "ru-clean.png",
+    "ru-faint.png",
+    "ru-noisy.jpg",
+    "ru-perspective.jpg"
+  ],
+  "runs": [
+    {
+      "sequential_seconds": 7.340571942999986,
+      "batch_seconds": 3.2661743239999623,
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "batch_exit": 0
+    },
+    {
+      "sequential_seconds": 7.032551545000047,
+      "batch_seconds": 3.308915422000041,
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "batch_exit": 0
+    }
+  ]
+}

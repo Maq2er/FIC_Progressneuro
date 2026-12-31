@@ -11,10 +11,12 @@ from .models import Block, ExtractionError, Options
 
 class OCR:
     name = "tesseract"
-    def __init__(self, options: Options):
+    def __init__(self, options: Options, *, create_pdf: bool = False):
         self.options = options
         self.executable = None
         self.languages_checked = False
+        self.create_pdf = create_pdf
+        self.last_pdf = None
 
     def _command(self):
         if self.executable is None:
@@ -53,6 +55,7 @@ class OCR:
 
     def read(self, image: Image.Image, page: int):
         self._ensure_languages()
+        self.last_pdf = None
         with tempfile.TemporaryDirectory(prefix="fic-ocr-") as directory:
             input_path = Path(directory) / "page.png"
             output = Path(directory) / "result"
@@ -68,6 +71,9 @@ class OCR:
                 args += ["--tessdata-dir", self.options.tessdata_dir]
             args += ["-l", self.options.language, "--dpi", str(self.options.dpi),
                      "--psm", str(self.options.psm), "-c", "tessedit_create_txt=1", "-c", "tessedit_create_tsv=1"]
+            if self.create_pdf:
+                # Ask Tesseract for TXT, TSV and an invisible text-layer PDF in the same recognition pass.
+                args += ["-c", "tessedit_create_pdf=1"]
             self._run(args)
             try:
                 text_path, tsv_path = output.with_suffix(".txt"), output.with_suffix(".tsv")
@@ -76,6 +82,11 @@ class OCR:
                     raise ExtractionError("OCR output exceeds the configured text limit.")
                 text = text_path.read_text(encoding="utf-8")
                 tsv = tsv_path.read_text(encoding="utf-8")
+                if self.create_pdf:
+                    pdf_path = output.with_suffix(".pdf")
+                    # PDF is an optional export: oversize should not invalidate the OCR result.
+                    if pdf_path.is_file() and pdf_path.stat().st_size <= 25 * 1024 * 1024:
+                        self.last_pdf = pdf_path.read_bytes()
             except OSError as e:
                 raise ExtractionError("Tesseract did not produce both expected outputs.") from e
         return text, parse_tsv(tsv, page), list(image.size)

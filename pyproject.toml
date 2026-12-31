@@ -4,19 +4,23 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fic-progressneuro"
-version = "2.0.0"
-description = "Local CPU document extraction and OCR with traceable results"
+version = "2.1.0"
+description = "Local CPU document scanner, OCR and traceable document extraction"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
   "Pillow>=11,<14",
   "pypdfium2>=4.30,<6",
   "python-docx>=1.1,<2",
+  "opencv-python-headless>=4.10,<6",
+  "numpy>=1.26,<3",
 ]
 
 [project.scripts]
 fic = "fic.cli:main"
 fic-web = "fic.web:main"
+fic-scan = "fic.scan_tool:main"
+fic-batch = "fic.batch:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
